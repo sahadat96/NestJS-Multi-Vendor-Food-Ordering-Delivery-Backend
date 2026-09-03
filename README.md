@@ -272,7 +272,6 @@ npm run start:prod
 ## Maintainer
 
 Developed by:
-Sahadat Hossain
 ```txt
 Sahadat Hossain
 sahadatsoftdev96@gmail.com
